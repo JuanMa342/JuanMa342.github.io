@@ -72,6 +72,24 @@
         .card ul { margin: 0; padding-left: 1.2rem; }
         .card li { margin-bottom: 0.4rem; }
 
+        /* Enlaces a Certificados */
+        .cert-link {
+            display: inline-block;
+            margin-top: 0.85rem;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            background: #eff6ff;
+            padding: 0.35rem 0.8rem;
+            border-radius: 5px;
+            border: 1px solid #bfdbfe;
+            transition: background 0.2s;
+        }
+        .cert-link:hover {
+            background: #dbeafe;
+        }
+
         footer {
             text-align: center;
             padding: 2.5rem 1.5rem;
@@ -87,6 +105,13 @@
             font-weight: 600;
             text-decoration: none;
         }
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.8rem;
+        }
         .btn {
             display: inline-block;
             background: var(--primary);
@@ -94,8 +119,11 @@
             padding: 0.75rem 1.6rem;
             text-decoration: none;
             border-radius: 5px;
-            margin-top: 0.5rem;
             font-weight: 600;
+            transition: opacity 0.2s;
+        }
+        .btn-secondary {
+            background: #334155;
         }
         .btn:hover { opacity: 0.9; }
     </style>
@@ -103,7 +131,6 @@
 <body>
 
     <header>
-        <!-- Asegurate de guardar tu foto como "perfil.jpg" en la misma carpeta que este archivo -->
         <img src="perfil.jpeg" alt="Foto de Juan Manuel Gimenez" class="profile-pic">
         <h1>Juan Manuel Gimenez</h1>
         <p>Ingeniero Industrial - Data Analyst | Optimización de Procesos, Automatización CAD y Análisis de Datos</p>
@@ -181,12 +208,35 @@
             <div class="card">
                 <h3>Ingeniería Industrial</h3>
                 <p class="meta-info">Universidad Nacional de La Plata (UNLP) | 2018 – 2025 · Promedio: 7.38 / 10</p>
+                <a href="https://servicios.unlp.edu.ar/validar/titulo/1/c7c4a24696183175ffa95531c5d2ba11" target="_blank" class="cert-link">Validar título oficial UNLP ↗</a>
             </div>
 
             <div class="card">
                 <h3>Certificación de Data Analyst & Especializaciones en Python</h3>
                 <p class="meta-info">Digital House · Buenos Aires | 2025 – 2026</p>
                 <p style="margin: 0;">Trayectoria certificada en Visualización y Dashboards Avanzados, Python (Pandas, visualización), Power BI, Exploración y Limpieza de Datos, Bases de Datos en MySQL, Estadística Analítica y Matemática para IA.</p>
+                <a href="https://drive.google.com/drive/folders/17igcNPV_NyOgf8eDd46qQmUjkV5GLXAR?usp=sharing" target="_blank" class="cert-link">Ver certificados en Drive ↗</a>
+            </div>
+
+            <div class="card">
+                <h3>Certificación en Instrumentación Industrial</h3>
+                <p class="meta-info">Fundación YPF · Buenos Aires | Diciembre 2026 · 16 hs</p>
+                <p style="margin: 0;">Medición y control de variables de proceso (presión, temperatura, caudal y nivel), selección y calibración de sensores, transmisores e instrumentos de campo, y análisis de lazos de control en entornos productivos.</p>
+                <a href="https://lab.fundacionypf.org/certificados/validar/391938988955777375596182125734194932489941291679" target="_blank" class="cert-link">Validar credencial oficial ↗</a>
+            </div>
+
+            <div class="card">
+                <h3>Certificación en Automatización</h3>
+                <p class="meta-info">Fundación YPF · Buenos Aires | Diciembre 2026 · 16 hs</p>
+                <p style="margin: 0;">Fundamentos de sistemas automatizados, lógica de control industrial, integración de actuadores y sensores, arquitectura de controladores y optimización operativa de procesos industriales.</p>
+                <a href="https://lab.fundacionypf.org/certificados/validar/858927732867862287267293695991339613161154898884" target="_blank" class="cert-link">Validar credencial oficial ↗</a>
+            </div>
+
+            <div class="card">
+                <h3>English Certificate – C1 Advanced (64/100)</h3>
+                <p class="meta-info">EF SET | Enero 2026</p>
+                <p style="margin: 0;">Dominio profesional completo del idioma inglés (Comprensión auditiva C2 Proficient, Lectura y Expresión oral B2 Upper Intermediate).</p>
+                <a href="https://cert.efset.org/DfoW7d" target="_blank" class="cert-link">Validar certificado EF SET ↗</a>
             </div>
         </section>
 
@@ -199,7 +249,10 @@
             <a href="mailto:juanmanuelgimenez705@gmail.com">juanmanuelgimenez705@gmail.com</a> · 
             <a href="tel:+541131123119">+54 11 3112-3119</a>
         </div>
-        <a href="https://www.linkedin.com/in/ingeniero-industrial-gimenez/" target="_blank" class="btn">Conectar en LinkedIn</a>
+        <div class="btn-group">
+            <a href="https://linkedin.com" target="_blank" class="btn">Conectar en LinkedIn</a>
+            <a href="https://github.com" target="_blank" class="btn btn-secondary">Ver repositorios en GitHub</a>
+        </div>
     </footer>
 
 </body>
